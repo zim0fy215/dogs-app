@@ -8,29 +8,38 @@ const dogs: Dog[] = dogsData;
 function DogsPage() {
   const [content, changeContent] = useState("");
   const [choice, changeChoice] = useState("default");
+  const [weight, changeWeight] = useState("all");
 
   const search = content.trim().toLowerCase();
   const filteredDogs = dogs.filter((dog) =>
     dog.name.toLowerCase().includes(search),
   );
-
+  const filteredWeight = filteredDogs.filter((dog) => {
+    switch (weight) {
+      case "small":
+        return dog.weightKg <= 5;
+      case "medium":
+        return dog.weightKg > 5 && dog.weightKg <= 10;
+      case "large":
+        return dog.weightKg > 10;
+      default:
+        return true;
+    }
+  });
   function sorting(a: Dog, b: Dog) {
     switch (choice) {
       case "alphabet":
         return a.name.localeCompare(b.name, "pl");
-        break;
       case "asc":
         return a.pricePln - b.pricePln;
-        break;
       case "desc":
         return b.pricePln - a.pricePln;
-        break;
       default:
-        break;
+        return 0;
     }
   }
 
-  const sortedDogs = [...filteredDogs].sort(sorting);
+  const sortedDogs = [...filteredWeight].sort(sorting);
 
   return (
     <>
@@ -44,6 +53,12 @@ function DogsPage() {
         <option value="alphabet">A-Z</option>
         <option value="asc">Najtańsze do najdroższych</option>
         <option value="desc">Najdroższe do najtańszych</option>
+      </select>
+      <select value={weight} onChange={(e) => changeWeight(e.target.value)}>
+        <option value="small">Do 5 kg</option>
+        <option value="medium">Pomiędzy 5 a 10 kg</option>
+        <option value="large">Więcej niż 10 kg</option>
+        <option value="all">Wszystkie</option>
       </select>
 
       {sortedDogs.length === 0 ? (
