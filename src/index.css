@@ -10,3 +10,20 @@ body {
   color: #000;
   font-family: system-ui, sans-serif;
 }
+
+nav {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+nav a {
+  color: #000;
+  text-decoration: none;
+}
+
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
