@@ -6,7 +6,11 @@ import { useSearchParams } from "react-router";
 
 const dogs: Dog[] = dogsData;
 
-function DogsPage() {
+type DogsPageProps = {
+  favoritesCount: number;
+};
+
+function DogsPage({ favoritesCount }: DogsPageProps) {
   const [content, changeContent] = useState("");
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -53,28 +57,38 @@ function DogsPage() {
 
   return (
     <>
-      <input
-        type="text"
-        value={content}
-        onChange={(e) => changeContent(e.target.value)}
-      />
-      <select value={choice} onChange={(e) => changeParam("sort", e.target.value)}>
-        <option value="default">Kolejnosc pliku JSON</option>
-        <option value="alphabet">A-Z</option>
-        <option value="price-asc">Najtańsze do najdroższych</option>
-        <option value="price-desc">Najdroższe do najtańszych</option>
-      </select>
-      <select value={weight} onChange={(e) => changeParam("size", e.target.value)}>
-        <option value="small">Do 5 kg</option>
-        <option value="medium">Pomiędzy 5 a 10 kg</option>
-        <option value="large">Więcej niż 10 kg</option>
-        <option value="all">Wszystkie</option>
-      </select>
+      <p className="favorites-count">Ulubione rasy: {favoritesCount}</p>
+      <div className="controls">
+        <input
+          type="text"
+          placeholder="Szukaj rasy..."
+          value={content}
+          onChange={(e) => changeContent(e.target.value)}
+        />
+        <select
+          value={choice}
+          onChange={(e) => changeParam("sort", e.target.value)}
+        >
+          <option value="default">Kolejnosc pliku JSON</option>
+          <option value="alphabet">A-Z</option>
+          <option value="price-asc">Najtańsze do najdroższych</option>
+          <option value="price-desc">Najdroższe do najtańszych</option>
+        </select>
+        <select
+          value={weight}
+          onChange={(e) => changeParam("size", e.target.value)}
+        >
+          <option value="small">Do 5 kg</option>
+          <option value="medium">Pomiędzy 5 a 10 kg</option>
+          <option value="large">Więcej niż 10 kg</option>
+          <option value="all">Wszystkie</option>
+        </select>
+      </div>
 
       {sortedDogs.length === 0 ? (
-        <p>No dogs found.</p>
+        <p className="empty">No dogs found.</p>
       ) : (
-        <div>
+        <div className="dog-list">
           {sortedDogs.map((dog) => (
             <DogCard key={dog.id} dog={dog} />
           ))}

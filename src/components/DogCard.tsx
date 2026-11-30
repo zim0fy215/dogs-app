@@ -7,7 +7,7 @@ type DogCardProps = {
 
 function DogCard({ dog }: DogCardProps) {
   return (
-    <div>
+    <div className="dog-card">
       <h2>
         <Link to={`/dogs/${dog.id}`}>{dog.name}</Link>
       </h2>

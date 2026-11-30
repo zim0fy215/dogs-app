@@ -1,7 +1,6 @@
 import { Routes, Route, NavLink } from "react-router";
 import HomePage from "./pages/HomePage";
-import DogsPage from "./pages/DogsPage";
-import DogInfo from "./components/DogInfo";
+import DogsLayout from "./pages/DogsLayout";
 
 function App() {
   return (
@@ -13,11 +12,12 @@ function App() {
         <NavLink to="/dogs">Rasy psow</NavLink>
       </nav>
 
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/dogs" element={<DogsPage />} />
-        <Route path="/dogs/:id" element={<DogInfo />} />
-      </Routes>
+      <main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/dogs/*" element={<DogsLayout />} />
+        </Routes>
+      </main>
     </>
   );
 }
