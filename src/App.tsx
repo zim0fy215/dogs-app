@@ -1,6 +1,6 @@
-import { Routes, Route, NavLink } from 'react-router'
-import HomePage from './pages/HomePage'
-import DogsPage from './pages/DogsPage'
+import { Routes, Route, NavLink } from "react-router";
+import HomePage from "./pages/HomePage";
+import DogsPage from "./pages/DogsPage";
 
 function App() {
   return (
@@ -17,7 +17,7 @@ function App() {
         <Route path="/dogs" element={<DogsPage />} />
       </Routes>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

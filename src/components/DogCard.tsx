@@ -1,8 +1,8 @@
-import type { Dog } from '../types/dog'
+import type { Dog } from "../types/dog";
 
 type DogCardProps = {
-  dog: Dog
-}
+  dog: Dog;
+};
 
 function DogCard({ dog }: DogCardProps) {
   return (
@@ -11,7 +11,7 @@ function DogCard({ dog }: DogCardProps) {
       <p>Waga: {dog.weightKg} kg</p>
       <p>Cena: {dog.pricePln} PLN</p>
     </div>
-  )
+  );
 }
 
-export default DogCard
+export default DogCard;
