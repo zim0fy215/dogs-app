@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import type { Dog } from "../types/dog";
 
 type DogCardProps = {
@@ -7,7 +8,9 @@ type DogCardProps = {
 function DogCard({ dog }: DogCardProps) {
   return (
     <div>
-      <h2>{dog.name}</h2>
+      <h2>
+        <Link to={`/dogs/${dog.id}`}>{dog.name}</Link>
+      </h2>
       <p>Waga: {dog.weightKg} kg</p>
       <p>Cena: {dog.pricePln} PLN</p>
     </div>
