@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Labrador Retriever",
+    "weightKg": 32,
+    "pricePln": 6000,
+    "description": "Przyjazny i łagodny pies rodzinny, pierwotnie hodowany do aportowania zwierzyny. Uwielbia wodę i ruch."
+  },
+  {
+    "id": 2,
+    "name": "Owczarek niemiecki",
+    "weightKg": 35,
+    "pricePln": 5500,
+    "description": "Inteligentny i odważny pies pracujący, często wykorzystywany w policji, wojsku i jako pies przewodnik."
+  },
+  {
+    "id": 3,
+    "name": "Golden Retriever",
+    "weightKg": 30,
+    "pricePln": 6500,
+    "description": "Łagodny i oddany pies o złocistej sierści, chętny do współpracy i świetny w kontakcie z dziećmi."
+  },
+  {
+    "id": 4,
+    "name": "Buldog francuski",
+    "weightKg": 12,
+    "pricePln": 8000,
+    "description": "Niewielki, wesoły pies do towarzystwa z charakterystycznymi uszami nietoperza. Dobrze odnajduje się w mieszkaniu."
+  },
+  {
+    "id": 5,
+    "name": "Beagle",
+    "weightKg": 11,
+    "pricePln": 4500,
+    "description": "Ciekawski i towarzyski pies gończy o doskonałym węchu, pierwotnie używany do polowań na zające."
+  },
+  {
+    "id": 6,
+    "name": "Pudel duży",
+    "weightKg": 25,
+    "pricePln": 6000,
+    "description": "Bardzo inteligentny i elegancki pies o kręconej, prawie nieliniejącej sierści. Dawniej aportował z wody."
+  },
+  {
+    "id": 7,
+    "name": "Siberian Husky",
+    "weightKg": 23,
+    "pricePln": 5000,
+    "description": "Wytrzymały pies zaprzęgowy z Syberii, często o niebieskich oczach. Potrzebuje dużo ruchu i aktywności."
+  },
+  {
+    "id": 8,
+    "name": "Jamnik",
+    "weightKg": 9,
+    "pricePln": 4000,
+    "description": "Długi pies na krótkich łapach, hodowany do polowań na borsuki. Odważny, sprytny i bywa uparty."
+  },
+  {
+    "id": 9,
+    "name": "Border Collie",
+    "weightKg": 18,
+    "pricePln": 5000,
+    "description": "Uważany za najinteligentniejszą rasę psów. Niezwykle energiczny pies pasterski, który potrzebuje zajęcia."
+  },
+  {
+    "id": 10,
+    "name": "Rottweiler",
+    "weightKg": 50,
+    "pricePln": 6000,
+    "description": "Silny i pewny siebie pies stróżujący, lojalny wobec rodziny i czujny wobec obcych."
+  },
+  {
+    "id": 11,
+    "name": "Yorkshire Terrier",
+    "weightKg": 3,
+    "pricePln": 4000,
+    "description": "Malutki terier o długiej, jedwabistej sierści i dużym temperamencie. Popularny pies do towarzystwa."
+  },
+  {
+    "id": 12,
+    "name": "Bokser",
+    "weightKg": 30,
+    "pricePln": 5000,
+    "description": "Umięśniony, energiczny i wesoły pies, znany z cierpliwości wobec dzieci."
+  },
+  {
+    "id": 13,
+    "name": "Shih Tzu",
+    "weightKg": 6,
+    "pricePln": 4500,
+    "description": "Starożytna rasa do towarzystwa, dawniej ulubieniec chińskiego dworu cesarskiego. Pogodny i przywiązany do ludzi."
+  },
+  {
+    "id": 14,
+    "name": "Owczarek australijski",
+    "weightKg": 25,
+    "pricePln": 6500,
+    "description": "Niestrudzony pies pasterski, mimo nazwy wyhodowany na amerykańskich ranczach. Bystry i chętny do pracy."
+  },
+  {
+    "id": 15,
+    "name": "Dog niemiecki",
+    "weightKg": 65,
+    "pricePln": 6000,
+    "description": "Jedna z najwyższych ras psów, nazywana łagodnym olbrzymem. Spokojny i przyjazny mimo imponujących rozmiarów."
+  },
+  {
+    "id": 16,
+    "name": "Chihuahua",
+    "weightKg": 2.5,
+    "pricePln": 4000,
+    "description": "Najmniejsza rasa psów na świecie, pochodząca z Meksyku. Pełna temperamentu i bardzo przywiązana do właściciela."
+  },
+  {
+    "id": 17,
+    "name": "Berneński pies pasterski",
+    "weightKg": 45,
+    "pricePln": 7000,
+    "description": "Trójbarwny szwajcarski pies wiejski, dawniej używany do ciągnięcia wózków i pilnowania bydła. Spokojny i dobroduszny."
+  },
+  {
+    "id": 18,
+    "name": "Shiba Inu",
+    "weightKg": 9,
+    "pricePln": 9000,
+    "description": "Starożytna japońska rasa myśliwska o lisim wyglądzie. Niezależna, czujna i pełna energii."
+  },
+  {
+    "id": 19,
+    "name": "Polski owczarek nizinny",
+    "weightKg": 18,
+    "pricePln": 4500,
+    "description": "Polska rasa pasterska (PON) o długiej, kudłatej sierści. Bystry, pewny siebie i obdarzony świetną pamięcią."
+  },
+  {
+    "id": 20,
+    "name": "Cavalier King Charles Spaniel",
+    "weightKg": 7,
+    "pricePln": 7000,
+    "description": "Łagodny spaniel do towarzystwa, nazwany na cześć angielskiego króla Karola II. Czuły i przyjazny wobec wszystkich."
+  }
+]
